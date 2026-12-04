@@ -1,4 +1,4 @@
-# Beijing Next-Day PM2.5 Advisory — CS-808 Semester Project (Team XX)
+# Beijing Next-Day PM2.5 Advisory  CS-808 Semester Project (Team 01)
 
 End-to-end, locally reproducible data product: **will a Beijing monitoring station's daily mean
 PM2.5 exceed the 75 µg/m³ standard tomorrow?** Built from 12 hourly station tables (2013–2017),
@@ -89,7 +89,7 @@ threshold on validation F1; the test year is scored once.
 | *Name 3* | *ID* | *e.g. `app.py` Views 2 and 4, `src/scoring.py`, `SYSTEM_CARD.md`* |
 
 ## AI assistance disclosure
-*(Edit to reflect what your team actually did.)* We used Claude (Anthropic) to generate the
+We used Claude (Anthropic) to generate the
 initial repository: SQL preparation, training pipeline, tests, dashboard and draft documentation.
 The team reviewed, ran and modified every file. Every member can explain the SQL transforms,
 leakage defences, tests, dashboard logic and limitations in the viva.
