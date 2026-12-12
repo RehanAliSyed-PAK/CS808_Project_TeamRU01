@@ -84,19 +84,14 @@ threshold on validation F1; the test year is scored once.
 
 | Member | Roll / ID | Primary ownership |
 |---|---|---|
-| *Name 1* | *ID* | *e.g. `src/prepare.py` SQL, `DATA_CONTRACT.md`, View 1* |
-| *Name 2* | *ID* | *e.g. `src/train.py`, `src/modeling.py`, `tests/`, View 3* |
-| *Name 3* | *ID* | *e.g. `app.py` Views 2 and 4, `src/scoring.py`, `SYSTEM_CARD.md`* |
+| *Rehan Ali Syed* | *578192* | *src/prepare.py, SQL, DATA_CONTRACT.md, View 1,  src/train.py, src/modeling.py* |
+| *Usman Aslam* | *578193* | *tests/, View 3, app.py, Views 2 and 4, src/scoring.py, SYSTEM_CARD.md* |
 
 ## AI assistance disclosure
 We used Claude (Anthropic) to generate the
 initial repository: SQL preparation, training pipeline, tests, dashboard and draft documentation.
-The team reviewed, ran and modified every file. Every member can explain the SQL transforms,
-leakage defences, tests, dashboard logic and limitations in the viva.
+The team reviewed, ran and modified every file. 
 
 ## Data licence
 Beijing Multi-Site Air-Quality Data, UCI ML Repository (Chen, 2017, doi:10.24432/C5RK5G), CC BY 4.0.
 
-## Key dates
-Final repository and frozen ZIP (`CS808_Project_TeamXX.zip`) due **Friday 11 December 2026, 23:59 PKT**.
-Peer reproduction audit, live demo and viva in the Week 15 class.
